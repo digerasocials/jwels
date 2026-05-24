@@ -2241,3 +2241,162 @@ select.form-luxury-input {
     opacity: 1;
     transform: translateY(0);
 }
+
+
+/* ==========================================================================
+   18. PREMIUM MOBILE & TOUCHSCREEN OPTIMIZATIONS
+   ========================================================================== */
+
+/* Overwrite Mobile Drawer CTA from WhatsApp green to Brand Gold Metallic */
+.btn-drawer-cta {
+    background: var(--color-gold-metallic) !important;
+    color: var(--color-bg-dark) !important;
+    box-shadow: 0 4px 15px rgba(170, 124, 17, 0.3) !important;
+}
+
+@media (max-width: 768px) {
+    /* Compact Section Padding to decrease extreme scroll lengths */
+    .about-section,
+    .collections-section,
+    .schemes-section,
+    .offers-section,
+    .gallery-section,
+    .testimonials-section,
+    .social-section,
+    .contact-section {
+        padding: 65px 0 !important;
+    }
+
+    /* Swipeable Horizontal Filter Tabs (Native App Vibe) */
+    .filter-tabs-wrapper {
+        justify-content: flex-start !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        padding: 0 10px 12px 10px !important;
+        margin-bottom: 35px !important;
+        gap: 10px !important;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none; /* Firefox */
+    }
+    .filter-tabs-wrapper::-webkit-scrollbar {
+        display: none; /* Safari / Chrome */
+    }
+    .btn-filter-tab {
+        flex-shrink: 0 !important;
+        padding: 8px 18px !important;
+        font-size: 9px !important;
+    }
+
+    /* Testimonial slider space tightening */
+    .testimonial-track {
+        height: 220px !important;
+    }
+    .testimonial-text {
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+        margin-bottom: 20px !important;
+    }
+    .testimonial-dots {
+        margin-top: 15px !important;
+    }
+    
+    /* Spacers & Card paddings */
+    .info-blocks-wrapper {
+        margin: 25px 0 !important;
+        gap: 15px !important;
+    }
+    .btn-primary, .btn-secondary {
+        padding: 12px 28px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    /* 2x2 Stats Grid instead of single vertical stacks */
+    .about-stats-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+    }
+    .stat-card {
+        padding: 22px 12px !important;
+    }
+    .stat-number {
+        font-size: 26px !important;
+        margin-bottom: 4px !important;
+    }
+    .stat-icon-wrapper {
+        width: 44px !important;
+        height: 44px !important;
+        margin-bottom: 12px !important;
+    }
+    .stat-label {
+        font-size: 9px !important;
+        letter-spacing: 1px !important;
+    }
+
+    /* 2-Column Mosaic Gallery Grid (Highly visual and extremely compact) */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        grid-auto-rows: 140px !important;
+        gap: 10px !important;
+    }
+    .gallery-item.size-wide {
+        grid-column: span 1 !important; /* Normalize spans for dense packaging */
+    }
+    .gallery-item.size-tall {
+        grid-row: span 1 !important;
+    }
+    .gallery-hover-overlay {
+        padding: 15px !important;
+    }
+    .gallery-hover-overlay h4 {
+        font-size: 11px !important;
+    }
+    .gallery-category {
+        font-size: 8px !important;
+        margin-bottom: 2px !important;
+    }
+    .gallery-icon {
+        top: 15px !important;
+        right: 15px !important;
+        font-size: 13px !important;
+    }
+
+    /* Spacers in Showcase */
+    .collections-grid {
+        gap: 20px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Logo adjustments for tight spaces */
+    .logo-main {
+        font-size: 16px !important;
+        letter-spacing: 2px !important;
+    }
+    .logo-sub {
+        font-size: 7px !important;
+        letter-spacing: 2.5px !important;
+    }
+    
+    /* Scheme Calculator space optimizations */
+    .scheme-calculator-card {
+        padding: 20px !important;
+    }
+    .calc-results-grid {
+        gap: 8px !important;
+    }
+    .calc-result-box {
+        padding: 12px !important;
+    }
+    .result-number {
+        font-size: 16px !important;
+    }
+    .result-label {
+        font-size: 8px !important;
+    }
+    
+    /* Social previews spacing */
+    .social-grid {
+        gap: 10px !important;
+    }
+}
