@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover exquisite craftsmanship and timeless elegance at Jwels Gold & Diamonds, Kannur, Kerala. [Address and Contact details masked for privacy]. Explore premium bridal collections, certified diamonds, and gold savings schemes.">
+    <meta name="keywords" content="Jwels Gold, Jwels Diamonds, Luxury Jewellery Store, Premium Bridal Jewellery, Wedding Sets, Gold Savings Scheme">
+    <meta name="author" content="Jwels Gold & Diamonds">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.jwelsgold.com">
+    <meta property="og:title" content="Jwels Gold & Diamonds | Modern Luxury Jewellery | Kannur, Kerala [Masked]">
+    <meta property="og:description" content="Experience master craftsmanship and unmatched purity in Kannur, Kerala [Address & contact details masked for privacy]. Explore premium gold, diamond, and bridal wedding collections.">
+    <meta property="og:image" content="assets/hero_banner.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Jwels Gold & Diamonds | Modern Luxury Jewellery">
+    <meta property="twitter:description" content="Experience master craftsmanship and unmatched purity.">
+    
+    <title>Jwels Gold & Diamonds | Crafted by Masters. Proven by Time.</title>
+    
+    <!-- Google Fonts: Cinzel, Playfair Display & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600;700;800&family=Montserrat:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar-container" id="navbar">
+        <div class="navbar-wrapper">
+            <!-- Brand Logo -->
+            <a href="#home" class="brand-logo" id="navLogo">
+                <span class="logo-main">JWELS</span>
+                <span class="logo-sub">GOLD & DIAMONDS</span>
+            </a>
+            
+            <!-- Desktop Navigation Links -->
+            <nav class="nav-links-desktop">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">Our Heritage</a>
+                <a href="#collections" class="nav-link">Collections</a>
+                <a href="#schemes" class="nav-link">Gold Scheme</a>
+                <a href="#offers" class="nav-link">Exclusive Offers</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Showroom</a>
+            </nav>
+
+            <!-- CTA & Mobile Toggle -->
+            <div class="nav-actions">
+                <button class="btn-nav-cta btn-trigger-booking">
+                    <i data-lucide="sparkles"></i> Book Consultation
+                </button>
+                <button class="btn-mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-menu-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <div class="brand-logo">
+                <span class="logo-main">JWELS</span>
+                <span class="logo-sub">GOLD & DIAMONDS</span>
+            </div>
+            <button class="btn-drawer-close" id="drawerCloseBtn" aria-label="Close Menu">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <nav class="drawer-links">
+            <a href="#home" class="drawer-link">Home</a>
+            <a href="#about" class="drawer-link">Our Heritage</a>
+            <a href="#collections" class="drawer-link">Collections</a>
+            <a href="#schemes" class="drawer-link">Gold Scheme</a>
+            <a href="#offers" class="drawer-link">Exclusive Offers</a>
+            <a href="#gallery" class="drawer-link">Gallery</a>
+            <a href="#testimonials" class="drawer-link">Reviews</a>
+            <a href="#contact" class="drawer-link">Showroom</a>
+        </nav>
+        <div class="drawer-footer">
+            <p class="drawer-phone"><i data-lucide="phone"></i> [Phone Masked for Privacy]</p>
+            <button class="btn-drawer-cta btn-trigger-booking">
+                <i data-lucide="calendar"></i> Book Consultation
+            </button>
+        </div>
+    </div>
+
+    <!-- MAIN APP CONTENT -->
+    <main>
+
+        <!-- 1. HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <!-- Background Image -->
+            <img src="assets/hero_banner.png" alt="Jwels Luxury Bridal Gold and Diamond Necklace Banner" class="hero-bg-img">
+            
+            <div class="hero-content-container">
+                <div class="badge-container scroll-reveal">
+                    <span class="gold-badge">ESTD. GOLD DISTRICT, ELITE STATE</span>
+                </div>
+                <h1 class="hero-title scroll-reveal">
+                    Crafted by Masters.<br>
+                    <span class="gold-gradient-text">Proven by Time.</span>
+                </h1>
+                <p class="hero-subtitle scroll-reveal">
+                    Indulge in unmatched purity and exquisite heritage designs. Our premier destination for luxury gold and certified diamond wedding craftsmanship.
+                </p>
+                <div class="hero-actions scroll-reveal">
+                    <a href="#collections" class="btn-primary">
+                        <span>Explore Collections</span> <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <i data-lucide="map-pin"></i> <span>Visit Showroom</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Smooth scroll indicator -->
+            <div class="scroll-down-indicator">
+                <span class="mouse-scroll">
+                    <span class="mouse-wheel"></span>
+                </span>
+                <span class="indicator-text">Scroll to Discover</span>
+            </div>
+        </section>
+
+
+        <!-- 2. ABOUT HERITAGE SECTION -->
+        <section id="about" class="about-section">
+            <div class="container grid-container">
+                <!-- Text Story -->
+                <div class="about-story scroll-reveal">
+                    <span class="section-tag">Our Legacy</span>
+                    <h2 class="section-title">Bridging Heritage <br>&amp; Modern Elegance</h2>
+                    <p class="section-desc">
+                        For decades, **Jwels Gold &amp; Diamonds** has stood as a beacon of trust, purity, and exquisite artistry in our flagship showroom. Our journey is woven with the threads of rich cultural legacy, creating gold and diamond masterpieces that celebrate the milestones of life.
+                    </p>
+                    <p class="section-desc">
+                        Every single piece of jewellery at Jwels undergoes rigorous quality checks. We strictly offer **916 BIS Hallmarked Gold** and **certified, ethically sourced diamonds**. From royal bridal chokers and traditional temple designs to modern luxury solitaire diamond arrays, our master goldsmiths meticulously craft stories of beauty and devotion.
+                    </p>
+                    
+                    <div class="signature-block">
+                        <span class="signature-title">The Promise of Purity</span>
+                        <span class="signature-tag">Jwels Family</span>
+                    </div>
+                </div>
+                
+                <!-- Stat Grid -->
+                <div class="about-stats-grid scroll-reveal">
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <h3 class="stat-number">100%</h3>
+                        <p class="stat-label">916 BIS Hallmarked Purity</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="heart"></i>
+                        </div>
+                        <h3 class="stat-number">10K+</h3>
+                        <p class="stat-label">Happy Wedding Brides</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="gem"></i>
+                        </div>
+                        <h3 class="stat-number">VVS-EF</h3>
+                        <p class="stat-label">Certified Fine Diamonds</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon-wrapper">
+                            <i data-lucide="clock"></i>
+                        </div>
+                        <h3 class="stat-number">25+</h3>
+                        <p class="stat-label">Years of Unbroken Trust</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 3. COLLECTIONS SECTION -->
+        <section id="collections" class="collections-section">
+            <div class="container text-center">
+                <span class="section-tag">Exquisite Creations</span>
+                <h2 class="section-title text-center">The Royal Showcase</h2>
+                <p class="section-subtitle">
+                    Explore curated masterworks categorized by design philosophy and occasion.
+                </p>
+
+                <!-- Filter Tabs -->
+                <div class="filter-tabs-wrapper scroll-reveal">
+                    <button class="btn-filter-tab active" data-filter="all">All Masterpieces</button>
+                    <button class="btn-filter-tab" data-filter="bridal">Bridal Wear</button>
+                    <button class="btn-filter-tab" data-filter="diamonds">Certified Diamonds</button>
+                    <button class="btn-filter-tab" data-filter="bangles">Luxury Bangles</button>
+                    <button class="btn-filter-tab" data-filter="wedding">Wedding Sets</button>
+                    <button class="btn-filter-tab" data-filter="coins">Gold Coins</button>
+                </div>
+
+                <!-- Showcase Grid -->
+                <div class="collections-grid scroll-reveal" id="collectionsGrid">
+                    <!-- Bridal Card -->
+                    <div class="collection-card-item" data-category="bridal">
+                        <div class="card-image-box">
+                            <img src="assets/bridal_coll.png" alt="Jwels Royal Bridal Choker Set">
+                            <div class="card-overlay-actions">
+                                <button class="btn-card-action view-btn" data-image="assets/bridal_coll.png" data-title="The Royal Malabar Bridal Choker" data-desc="A breathtaking hand-carved heritage wedding choker set, featuring 916 certified pure gold with fine ruby embellishments.">
+                                    <i data-lucide="zoom-in"></i> View Details
+                                </button>
+                                <button class="btn-card-action view-btn" data-image="assets/bridal_coll.png" data-title="The Royal Malabar Bridal Choker" data-desc="A breathtaking hand-carved heritage wedding choker set, featuring 916 certified pure gold with fine ruby embellishments.">
+                                    <i data-lucide="sparkles"></i> Inquire Now
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-details">
+                            <span class="card-meta">Heritage Collection</span>
+                            <h3 class="card-name">The Royal Malabar Choker</h3>
+                            <p class="card-desc">Intricate temple craftsmanship in pure 916 Gold.</p>
+                        </div>
+                    </div>
+
+                    <!-- Diamonds Card -->
+                    <div class="collection-card-item" data-category="diamonds">
+                        <div class="card-image-box">
+                            <img src="assets/diamond_coll.png" alt="Jwels Eternal Sparkle Diamond Necklace Set">
+                            <div class="card-overlay-actions">
+                                <button class="btn-card-action view-btn" data-image="assets/diamond_coll.png" data-title="Eternal Solitaire Cascades" data-desc="A masterfully engineered platinum-lined fine diamond necklace set utilizing sparkling VVS clarity, E-F color diamonds.">
+                                    <i data-lucide="zoom-in"></i> View Details
+                                </button>
+                                <button class="btn-card-action view-btn" data-image="assets/diamond_coll.png" data-title="Eternal Solitaire Cascades" data-desc="A masterfully engineered platinum-lined fine diamond necklace set utilizing sparkling VVS clarity, E-F color diamonds.">
+                                    <i data-lucide="sparkles"></i> Inquire Now
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-details">
+                            <span class="card-meta">Certified Diamond Showcase</span>
+                            <h3 class="card-name">Eternal Solitaire Cascades</h3>
+                            <p class="card-desc">Premium sparkling diamond collection crafted in platinum backings.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bangles Card -->
+                    <div class="collection-card-item" data-category="bangles">
+                        <div class="card-image-box">
+                            <img src="assets/bangles.png" alt="Ornate Jwels Gold Kada Bangles">
+                            <div class="card-overlay-actions">
+                                <button class="btn-card-action view-btn" data-image="assets/bangles.png" data-title="Imperial Temple Kadas" data-desc="Magnificent hand-carved wedding bangles, detailed with floral motifs, certified rubies, and premium 916 gold finish.">
+                                    <i data-lucide="zoom-in"></i> View Details
+                                </button>
+                                <button class="btn-card-action view-btn" data-image="assets/bangles.png" data-title="Imperial Temple Kadas" data-desc="Magnificent hand-carved wedding bangles, detailed with floral motifs, certified rubies, and premium 916 gold finish.">
+                                    <i data-lucide="sparkles"></i> Inquire Now
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-details">
+                            <span class="card-meta">Royal Bangle Collection</span>
+                            <h3 class="card-name">Imperial Temple Kadas</h3>
+                            <p class="card-desc">Chiseled premium gold bangles with embedded ruby cabochons.</p>
+                        </div>
+                    </div>
+
+                    <!-- Daily Wear Necklaces -->
+                    <div class="collection-card-item" data-category="bridal">
+                        <div class="card-image-box">
+                            <div class="placeholder-fallback-card gold-grad">
+                                <i data-lucide="sparkles" class="fallback-icon"></i>
+                                <span class="fallback-label">Daily Wear Elegance</span>
+                            </div>
+                            <div class="card-overlay-actions">
+                                <button class="btn-card-action view-btn" data-image="fallback-gold" data-title="Aura Lightweight Chains" data-desc="Ultra-durable, highly polished gold chains and matching drop earrings designed for daily glamour and professional settings.">
+                                    <i data-lucide="zoom-in"></i> View Details
+                                </button>
+                                <button class="btn-card-action view-btn" data-image="fallback-gold" data-title="Aura Lightweight Chains" data-desc="Ultra-durable, highly polished gold chains and matching drop earrings designed for daily glamour and professional settings.">
+                                    <i data-lucide="sparkles"></i> Inquire Now
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-details">
+                            <span class="card-meta">Daily Wear Showcase</span>
+                            <h3 class="card-name">Aura Lightweight Chains</h3>
+                            <p class="card-desc">Sleek, minimalist 22K daily wear necklaces and earring sets.</p>
+                        </div>
+                    </div>
+
+                    <!-- Wedding Sets -->
+                    <div class="collection-card-item" data-category="wedding">
+                        <div class="card-image-box">
+                            <div class="placeholder-fallback-card red-grad">
+                                <i data-lucide="gift" class="fallback-icon"></i>
+                                <span class="fallback-label">Bridal Heritage Sets</span>
+                            </div>
+                            <div class="card-overlay-actions">
+                                <button class="btn-card-action view-btn" data-image="fallback-red" data-title="Devi Royal Wedding Assembly" data-desc="Complete custom-curated bridal arrays including long harams, choker, matching heavy jhumkas, and premium waistband.">
+                                    <i data-lucide="zoom-in"></i> View Details
+                                </button>
+                                <button class="btn-card-action view-btn" data-image="fallback-red" data-title="Devi Royal Wedding Assembly" data-desc="Complete custom-curated bridal arrays including long harams, choker, matching heavy jhumkas, and premium waistband.">
+                                    <i data-lucide="sparkles"></i> Inquire Now
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-details">
+                            <span class="card-meta">Royal Wedding Arrays</span>
+                            <h3 class="card-name">Devi Royal Wedding Assembly</h3>
+                            <p class="card-desc">Traditional complete wedding sets tailored for wedding brides.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gold Coins -->
+                    <div class="collection-card-item" data-category="coins">
+                        <div class="card-image-box">
+                            <div class="placeholder-fallback-card dark-grad">
+                                <i data-lucide="coins" class="fallback-icon"></i>
+                                <span class="fallback-label">999 Pure Laxmi Coins</span>
+                            </div>
+                            <div class="card-overlay-actions">
+                                <button class="btn-card-action view-btn" data-image="fallback-dark" data-title="Sovereign Laxmi Gold Coins" data-desc="Investment-grade 999.9 ultra-pure gold coins, stamped with Laxmi motif. Ideal for auspicious festivals and high-value savings.">
+                                    <i data-lucide="zoom-in"></i> View Details
+                                </button>
+                                <button class="btn-card-action view-btn" data-image="fallback-dark" data-title="Sovereign Laxmi Gold Coins" data-desc="Investment-grade 999.9 ultra-pure gold coins, stamped with Laxmi motif. Ideal for auspicious festivals and high-value savings.">
+                                    <i data-lucide="sparkles"></i> Inquire Now
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-details">
+                            <span class="card-meta">Investment Grade Gold</span>
+                            <h3 class="card-name">Sovereign Laxmi Gold Coins</h3>
+                            <p class="card-desc">24K (999.9) Pure gold coins for smart investment and gifts.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 5. GOLD BOOKING SCHEME CALCULATOR SECTION (FEATURED OFFER EXTRA) -->
+        <section id="schemes" class="schemes-section">
+            <div class="container grid-container items-center">
+                <!-- Image/Aesthetics Info -->
+                <div class="scheme-info scroll-reveal">
+                    <span class="section-tag">Jwels Smart Gold Saving Plan</span>
+                    <h2 class="section-title">Jwels Advance Gold Booking Scheme</h2>
+                    <p class="section-desc">
+                        Protect your wedding budget from unpredictable rising gold prices. Our popular **Advance Gold Booking Plan** lets you deposit a fixed monthly installment, letting you lock in the current gold rate or buy at the lowest rate at maturity!
+                    </p>
+                    <ul class="benefit-list">
+                        <li><i data-lucide="check-circle-2"></i> <strong>11-Month Duration:</strong> Smooth, structured monthly planning.</li>
+                        <li><i data-lucide="check-circle-2"></i> <strong>Zero Making Charge:</strong> Save up to 18% on craftsmanship costs!</li>
+                        <li><i data-lucide="check-circle-2"></i> <strong>Gold Rate Lock:</strong> Safeguard your hard-earned wealth.</li>
+                        <li><i data-lucide="check-circle-2"></i> <strong>Purity Assured:</strong> Completely redeemable in 916 Hallmarked gold.</li>
+                    </ul>
+                    <div class="scheme-app-promo">
+                        <p class="promo-text"><i data-lucide="smartphone"></i> Available on our mobile platform under **"Jwels Gold"**</p>
+                    </div>
+                </div>
+
+                <!-- Live Calculator Component -->
+                <div class="scheme-calculator-card scroll-reveal">
+                    <div class="calculator-header">
+                        <i data-lucide="calculator" class="calc-icon"></i>
+                        <h3>Gold Savings Estimator</h3>
+                        <p>Calculate your premium benefits upon maturity.</p>
+                    </div>
+                    
+                    <div class="calculator-body">
+                        <!-- Step 1: Installment Slider -->
+                        <div class="calc-input-group">
+                            <div class="slider-header">
+                                <label for="monthlyInstallment">Monthly Installment</label>
+                                <span class="slider-value" id="installmentValue">₹5,000</span>
+                            </div>
+                            <input type="range" id="monthlyInstallment" min="1000" max="50000" step="1000" value="5000" class="luxury-slider">
+                            <div class="slider-ticks">
+                                <span>₹1K</span>
+                                <span>₹10K</span>
+                                <span>₹25K</span>
+                                <span>₹50K</span>
+                            </div>
+                        </div>
+
+                        <!-- Scheme Outputs -->
+                        <div class="calc-results-grid">
+                            <div class="calc-result-box">
+                                <span class="result-label">Your Total Contribution</span>
+                                <span class="result-number" id="totalContribution">₹55,000</span>
+                            </div>
+                            <div class="calc-result-box highlight-box">
+                                <span class="result-label">Jwels Bonus Reward</span>
+                                <span class="result-number text-gold" id="bonusReward">₹5,000</span>
+                            </div>
+                            <div class="calc-result-box full-width">
+                                <span class="result-label">Total Value at Maturity</span>
+                                <span class="result-number" id="maturityValue">₹60,000</span>
+                            </div>
+                        </div>
+
+                        <!-- Special Schemes Perks -->
+                        <div class="scheme-bonus-perk">
+                            <div class="perk-icon"><i data-lucide="sparkles"></i></div>
+                            <p class="perk-text">
+                                **Bonus Perk:** You get completely **ZERO making charges** (VA) up to **18%** on your selected gold jewellery!
+                            </p>
+                        </div>
+
+                        <!-- CTA -->
+                        <button class="btn-primary full-width text-center" id="joinSchemeBtn">
+                            <span>Register Saving Plan</span> <i data-lucide="shield-check"></i>
+                        </button>
+                        <div id="schemeSuccess" class="form-success-message" style="display:none; margin-top:20px;">
+                            <i data-lucide="shield" class="success-icon"></i>
+                            <h5>Scheme Enrollment Requested</h5>
+                            <p>A Jwels scheme advisor will contact you to complete the paperwork.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 5. FEATURED OFFERS SECTION -->
+        <section id="offers" class="offers-section">
+            <div class="container">
+                <span class="section-tag text-center">Exclusive Campaigns</span>
+                <h2 class="section-title text-center">Auspicious Campaigns &amp; Offers</h2>
+                <p class="section-subtitle">
+                    Celebrate the festivals of prosperity and weddings with exceptional customer privileges.
+                </p>
+
+                <div class="offers-grid scroll-reveal">
+                    <!-- Offer 1: Akshaya Tritiya -->
+                    <div class="offer-card">
+                        <div class="offer-tag">Auspicious Season</div>
+                        <div class="offer-content">
+                            <h3>Akshaya Tritiya Shubh Aarambh</h3>
+                            <p class="offer-desc">
+                                Order during our Akshaya Tritiya window and receive free gold coins on every bridal jewellery booking. Ensure lifetime prosperity with guaranteed lowest gold booking rates.
+                            </p>
+                            <ul class="offer-bullets">
+                                <li><i data-lucide="gift"></i> Free 1g 24K Coin on purchases above ₹1.5 Lakhs</li>
+                                <li><i data-lucide="trending-down"></i> Rate protection guarantee</li>
+                            </ul>
+                            <button class="btn-text btn-trigger-booking" data-service="Savings Scheme">
+                                Inquire Offer <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Offer 2: Wedding Scheme -->
+                    <div class="offer-card featured-offer">
+                        <div class="offer-tag gold-bg">Wedding Special</div>
+                        <div class="offer-content">
+                            <h3>The Royal Heritage Bride Campaign</h3>
+                            <p class="offer-desc">
+                                Crafting dream arrays for wedding brides. Enjoy absolute zero making charges on our handcrafted heritage wedding sets. Book customized bridal consultations with our design masters.
+                            </p>
+                            <ul class="offer-bullets">
+                                <li><i data-lucide="check"></i> 100% VA waiver on heavy neckpieces</li>
+                                <li><i data-lucide="check"></i> Complimentary custom bridal photoshoot setup</li>
+                            </ul>
+                            <button class="btn-primary compact btn-trigger-booking" data-service="Bridal Wear">
+                                <span>Get Bridal Details</span> <i data-lucide="sparkles"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Offer 3: Custom Design -->
+                    <div class="offer-card">
+                        <div class="offer-tag">Craft Your Own</div>
+                        <div class="offer-content">
+                            <h3>Bespoke Custom Jewellery</h3>
+                            <p class="offer-desc">
+                                Have an antique concept in mind? Bring your design dreams, and our multi-generational goldsmith masters will forge them into certified high-purity golden masterpieces.
+                            </p>
+                            <ul class="offer-bullets">
+                                <li><i data-lucide="feather"></i> Detailed 3D jewelry CAD visualization</li>
+                                <li><i data-lucide="star"></i> Direct consultations with master craftsman</li>
+                            </ul>
+                            <button class="btn-text btn-trigger-booking" data-service="Bespoke Design">
+                                Consultation <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 6. GALLERY SECTION -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <span class="section-tag text-center">Cinematic Glimpses</span>
+                <h2 class="section-title text-center">Visual Showroom &amp; Artistry</h2>
+                <p class="section-subtitle">
+                    Step inside the opulent world of Jwels. Experience premium visual closeups of our fine creations and showroom.
+                </p>
+
+                <!-- Masonry / Responsive Grid -->
+                <div class="gallery-grid scroll-reveal">
+                    <div class="gallery-item size-wide" data-image="assets/showroom.png" data-title="Jwels Luxury Showroom" data-desc="Step into our flagship showroom. Exquisite displays, comfortable seating, and premium customer service.">
+                        <img src="assets/showroom.png" alt="Jwels Gold and Diamonds Grand Showroom Interior">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-category">Showroom Experience</span>
+                            <h4>Our Flagship Showroom</h4>
+                            <i data-lucide="expand" class="gallery-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-image="assets/hero_banner.png" data-title="Timeless Bridal Neckpiece" data-desc="Close-up of our signature bridal collection, illustrating premium gem placement and 916 gold glow.">
+                        <img src="assets/hero_banner.png" alt="Bridal Gold Luxury Necklace closeup">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-category">Product Closeups</span>
+                            <h4>The Timeless Choker</h4>
+                            <i data-lucide="expand" class="gallery-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="assets/bridal_coll.png" data-title="Traditional Temple Choker" data-desc="Hand-engraved temple design showing pure gold details and flawless red gemstones.">
+                        <img src="assets/bridal_coll.png" alt="Traditional Bridal Jewellery detail">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-category">Bridal Shoots</span>
+                            <h4>Luxury Bridal Artistry</h4>
+                            <i data-lucide="expand" class="gallery-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item size-tall" data-image="assets/diamond_coll.png" data-title="Eternal Solitaire Closeups" data-desc="Every gemstone is ethically sourced, hand-placed, and strictly VVS-EF quality.">
+                        <img src="assets/diamond_coll.png" alt="Exquisite Diamond Ring and Earring sparkles">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-category">Diamond Sparkle</span>
+                            <h4>Solitaire Perfection</h4>
+                            <i data-lucide="expand" class="gallery-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-image="assets/bangles.png" data-title="Engraved Traditional Bangles" data-desc="Macro detail of luxury wedding bangles resting on pure silk cloth.">
+                        <img src="assets/bangles.png" alt="Ornate Wedding Bangles">
+                        <div class="gallery-hover-overlay">
+                            <span class="gallery-category">Macro Photography</span>
+                            <h4>Crafted Kada Detail</h4>
+                            <i data-lucide="expand" class="gallery-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 7. TESTIMONIALS SECTION -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container text-center">
+                <span class="section-tag">Happy Hearts</span>
+                <h2 class="section-title">Words of Trust &amp; Purity</h2>
+                <p class="section-subtitle">
+                    Here is what our cherished wedding families and patrons say about their Jwels experience.
+                </p>
+
+                <!-- Custom Slider -->
+                <div class="testimonial-slider-container scroll-reveal">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="stars-row">
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                            </div>
+                            <blockquote class="testimonial-text">
+                                "We bought my entire wedding bridal gold sets from Jwels. The craftsmanship of their traditional Malabar chokers was incredible. The staff made us feel like royalty, and the transparency in weight and pricing gave our family absolute peace of mind!"
+                            </blockquote>
+                            <cite class="testimonial-author">— Elena &amp; Aarav, Verified Patrons</cite>
+                            <span class="testimonial-tag-badge"><i data-lucide="shield-check"></i> Verified Bridal Purchase</span>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="stars-row">
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                            </div>
+                            <blockquote class="testimonial-text">
+                                "Jwels' Gold Saving Plan was a life-saver for my daughter's wedding. We deposited installments monthly, locked in the rate, and saved huge amounts on making charges! Highly recommend their online calculators and friendly showroom staff."
+                            </blockquote>
+                            <cite class="testimonial-author">— Vikram S., Scheme Member</cite>
+                            <span class="testimonial-tag-badge"><i data-lucide="piggy-bank"></i> Scheme Member</span>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="stars-row">
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                            </div>
+                            <blockquote class="testimonial-text">
+                                "The diamond collections are beautiful! I was looking for a modern design for my engagement. They customized a solitaire ring for me in three days, complete with official certifications. The best diamond dealers without a doubt."
+                            </blockquote>
+                            <cite class="testimonial-author">— Dr. Elena G., Custom Diamond Client</cite>
+                            <span class="testimonial-tag-badge"><i data-lucide="gem"></i> Custom Diamond Client</span>
+                        </div>
+                    </div>
+
+                    <!-- Slider Nav Dots -->
+                    <div class="testimonial-dots" id="sliderDots">
+                        <button class="dot-btn active" data-index="0" aria-label="Slide 1"></button>
+                        <button class="dot-btn" data-index="1" aria-label="Slide 2"></button>
+                        <button class="dot-btn" data-index="2" aria-label="Slide 3"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 8. SOCIAL MEDIA SECTION -->
+        <section class="social-section">
+            <div class="container">
+                <span class="section-tag text-center">Stay Connected</span>
+                <h2 class="section-title text-center">Social Circles &amp; Style</h2>
+                <p class="section-subtitle">
+                    Follow us on Instagram <a href="#" class="text-gold bold">@jwelsgoldanddiamonds</a> for the latest arrivals, celebrity shoots, and bridal launch events.
+                </p>
+
+                <!-- Grid simulating Insta Feed -->
+                <div class="social-grid scroll-reveal">
+                    <div class="social-grid-card">
+                        <img src="assets/hero_banner.png" alt="Jwels Instagram Reel preview gold choker">
+                        <div class="social-hover-overlay">
+                            <i data-lucide="play" class="social-play-icon"></i>
+                            <span class="social-likes"><i data-lucide="heart"></i> 1.2K</span>
+                            <span class="social-comments"><i data-lucide="message-circle"></i> 45</span>
+                        </div>
+                    </div>
+                    <div class="social-grid-card">
+                        <img src="assets/bridal_coll.png" alt="Jwels Instagram Bridal Post">
+                        <div class="social-hover-overlay">
+                            <span class="social-likes"><i data-lucide="heart"></i> 980</span>
+                            <span class="social-comments"><i data-lucide="message-circle"></i> 18</span>
+                        </div>
+                    </div>
+                    <div class="social-grid-card">
+                        <img src="assets/showroom.png" alt="Jwels Instagram Showroom walk-through">
+                        <div class="social-hover-overlay">
+                            <i data-lucide="play" class="social-play-icon"></i>
+                            <span class="social-likes"><i data-lucide="heart"></i> 2.4K</span>
+                            <span class="social-comments"><i data-lucide="message-circle"></i> 89</span>
+                        </div>
+                    </div>
+                    <div class="social-grid-card">
+                        <img src="assets/diamond_coll.png" alt="Jwels Instagram Diamond Jewelry Showcase">
+                        <div class="social-hover-overlay">
+                            <span class="social-likes"><i data-lucide="heart"></i> 850</span>
+                            <span class="social-comments"><i data-lucide="message-circle"></i> 12</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 9. CONTACT SHOWROOM SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="container grid-container">
+                <!-- Location Cards & Actions -->
+                <div class="contact-details-box scroll-reveal">
+                    <span class="section-tag">Locate Us</span>
+                    <h2 class="section-title">Visit Our Royal Showroom</h2>
+                    <p class="section-desc">
+                        Come and explore our collections in an environment of comfort and elegance. Located conveniently in our premier Gold District.
+                    </p>
+
+                    <!-- Location info -->
+                    <div class="info-blocks-wrapper">
+                        <div class="info-item-block">
+                            <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                            <div class="info-content-text">
+                                <h4>Showroom Address</h4>
+                                <p>Jwels Showroom, Kannur Road,<br>[Address Masked for Privacy], Kannur, Kerala</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item-block">
+                            <div class="info-icon"><i data-lucide="clock"></i></div>
+                            <div class="info-content-text">
+                                <h4>Store Timings</h4>
+                                <p>Open Every Day: 9:30 AM — 7:30 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item-block">
+                            <div class="info-icon"><i data-lucide="phone"></i></div>
+                            <div class="info-content-text">
+                                <h4>Direct Enquiries</h4>
+                                <p>Phone: <strong>[Phone Masked for Privacy]</strong></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Buttons -->
+                    <div class="contact-buttons-wrapper">
+                        <button class="btn-primary btn-trigger-booking" data-service="Bridal Wear">
+                            <i data-lucide="calendar"></i> <span>Book Consultation</span>
+                        </button>
+                        <button class="btn-secondary btn-trigger-booking" data-service="General Inquiry">
+                            <i data-lucide="mail"></i> <span>Send Online Inquiry</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Google Maps Container -->
+                <div class="contact-map-wrapper scroll-reveal">
+                    <div class="map-card-outer">
+                        <!-- Generic elegant Google Maps Embed pointing to a generic coordinates frame -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9267154215286!2d80.24355551482205!3d13.008453490831608!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba85970c6755555%3A0x6795f55555555555!2sGold+Plaza+Luxury!5e0!3m2!1sen!2sin!4v1716560000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Jwels Gold & Diamonds Location Map">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-luxury">
+        <div class="container footer-grid">
+            <!-- Col 1: Brand -->
+            <div class="footer-brand-col">
+                <a href="#home" class="brand-logo">
+                    <span class="logo-main">JWELS</span>
+                    <span class="logo-sub">GOLD & DIAMONDS</span>
+                </a>
+                <p class="footer-tagline">
+                    "Purity You Can Trust. Craftsmanship You Can Wear."
+                </p>
+                <p class="footer-about-mini">
+                    Providing certified 916 hallmarked bridal wedding designs and premium diamonds in our flagship showroom.
+                </p>
+                <div class="footer-social-row">
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Phone" class="btn-trigger-booking"><i data-lucide="phone"></i></a>
+                </div>
+            </div>
+
+            <!-- Col 2: Navigation -->
+            <div class="footer-links-col">
+                <h4>Quick Navigation</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#home">Home Portal</a></li>
+                    <li><a href="#about">Our Legacy &amp; Purity</a></li>
+                    <li><a href="#collections">Royal Collections</a></li>
+                    <li><a href="#schemes">Gold Advance Booking</a></li>
+                    <li><a href="#offers">Campaigns &amp; Offers</a></li>
+                    <li><a href="#gallery">Showroom Gallery</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Contact & Info -->
+            <div class="footer-info-col">
+                <h4>Flagship Showroom</h4>
+                <ul class="footer-info-list">
+                    <li>
+                        <i data-lucide="map-pin"></i>
+                        <span>Jwels Showroom, Kannur Road, [Address Masked for Privacy], Kannur, Kerala</span>
+                    </li>
+                    <li>
+                        <i data-lucide="phone"></i>
+                        <span class="bold">[Phone Masked for Privacy]</span>
+                    </li>
+                    <li>
+                        <i data-lucide="mail"></i>
+                        <span>contact@[Masked].com</span>
+                    </li>
+                    <li>
+                        <i data-lucide="calendar"></i>
+                        <span>Open Daily: 9:30 AM — 7:30 PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+            <div class="container bottom-bar-wrapper">
+                <p class="copyright-text">
+                    &copy; 2026 Jwels Gold &amp; Diamonds. All Rights Reserved. 
+                </p>
+                <div class="security-badges">
+                    <span><i data-lucide="shield-check"></i> 916 BIS Hallmarked</span>
+                    <span><i data-lucide="verified"></i> 100% Certified Purity</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- LIGHTBOX / DETAIL MODAL (INCLUDES LOCAL INQUIRY FORM) -->
+    <div class="luxury-modal" id="detailsModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content-wrapper">
+            <button class="btn-modal-close" id="modalCloseBtn" aria-label="Close details">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-layout-grid">
+                <div class="modal-image-panel">
+                    <img src="" alt="Detailed view" id="modalImg">
+                    <div class="modal-image-fallback-div" id="modalFallbackDiv">
+                        <i data-lucide="sparkles" class="modal-fallback-icon"></i>
+                        <span id="modalFallbackLabel">Jewellery Detail</span>
+                    </div>
+                </div>
+                <div class="modal-details-panel">
+                    <span class="modal-meta-tag">Jwels Signature</span>
+                    <h3 class="modal-title" id="modalTitle">Product Title</h3>
+                    <p class="modal-desc" id="modalDesc">Detailed description of craftsmanship, carat count, weight features, and purity.</p>
+                    
+                    <div class="purity-assurance-badge">
+                        <i data-lucide="check-square"></i>
+                        <div>
+                            <h5>916 BIS Hallmark Guaranteed</h5>
+                            <p>Every piece is certified and laser stamped for standard quality assurance.</p>
+                        </div>
+                    </div>
+
+                    <!-- Direct self-contained Inquiry form -->
+                    <div class="modal-action-box" id="modalActionContainer">
+                        <form id="modalInquiryForm" class="modal-luxury-form">
+                            <div class="form-input-row">
+                                <input type="text" placeholder="Your Name" required class="form-luxury-input" id="inquiryName">
+                                <input type="tel" placeholder="Phone Number" required class="form-luxury-input" id="inquiryPhone">
+                            </div>
+                            <button type="submit" class="btn-primary full-width text-center">
+                                <span>Request Private Viewing</span> <i data-lucide="sparkles"></i>
+                            </button>
+                        </form>
+                        <div id="modalInquirySuccess" class="form-success-message" style="display:none;">
+                            <i data-lucide="check-circle" class="success-icon"></i>
+                            <h5>Request Registered Successfully</h5>
+                            <p>Our private concierge will contact you shortly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- DEDICATED CONSULTATION BOOKING MODAL -->
+    <div class="luxury-modal" id="bookingModal">
+        <div class="modal-overlay" id="bookingModalOverlay"></div>
+        <div class="modal-content-wrapper max-narrow">
+            <button class="btn-modal-close" id="bookingModalCloseBtn" aria-label="Close details">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-details-panel text-center">
+                <span class="modal-meta-tag">Jwels Private Curator</span>
+                <h3 class="modal-title" id="bookingModalTitle">Private Consultation</h3>
+                <p class="modal-desc" id="bookingModalDesc">Request a private curation session or bridal viewing with our master goldsmiths.</p>
+                
+                <form id="luxuryBookingForm" class="modal-luxury-form">
+                    <input type="text" placeholder="Your Name" required class="form-luxury-input" id="bookingName">
+                    <input type="tel" placeholder="Phone Number" required class="form-luxury-input" id="bookingPhone">
+                    <select required class="form-luxury-input" id="bookingService">
+                        <option value="" disabled selected>Select Curation Area</option>
+                        <option value="Bridal Wear">Bridal Heritage Curation</option>
+                        <option value="Certified Diamonds">Diamond Consultation</option>
+                        <option value="Bespoke Design">Bespoke Custom Forge</option>
+                        <option value="Savings Scheme">Savings Scheme Enrollment</option>
+                        <option value="General Inquiry">General Collections Query</option>
+                    </select>
+                    <button type="submit" class="btn-primary full-width text-center">
+                        <span>Schedule Curator Call</span> <i data-lucide="sparkles"></i>
+                    </button>
+                </form>
+                <div id="bookingSuccess" class="form-success-message" style="display:none;">
+                    <i data-lucide="shield-check" class="success-icon"></i>
+                    <h5>Consultation Requested</h5>
+                    <p>Our private concierge will contact you within 2 hours to confirm your schedule.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="js/script.js"></script>
+</body>
+</html>
