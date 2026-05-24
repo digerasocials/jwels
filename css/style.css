@@ -2264,7 +2264,127 @@ select.form-luxury-input {
     .testimonials-section,
     .social-section,
     .contact-section {
-        padding: 65px 0 !important;
+        padding: 60px 0 !important;
+    }
+
+    /* Fix 1: Promise of Purity Section (About Stats) change layout to 2*2 */
+    .about-stats-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 15px !important;
+    }
+    .stat-card {
+        padding: 20px 10px !important;
+    }
+    .stat-number {
+        font-size: 26px !important;
+        margin-bottom: 4px !important;
+    }
+    .stat-icon-wrapper {
+        width: 44px !important;
+        height: 44px !important;
+        margin-bottom: 12px !important;
+    }
+    .stat-label {
+        font-size: 9px !important;
+        letter-spacing: 1px !important;
+    }
+
+    /* Fix 2: Royal Showcase Section - reduce image size / change layout to a compact 2-column grid */
+    .collections-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 15px !important;
+    }
+    .collection-card-item {
+        flex-direction: column !important;
+    }
+    .card-image-box {
+        aspect-ratio: 1 / 1 !important; /* Force tight square aspect ratio to keep images small and uniform */
+        height: auto !important;
+    }
+    .card-details {
+        padding: 12px 10px !important;
+    }
+    .card-name {
+        font-size: 13px !important;
+        margin-bottom: 4px !important;
+    }
+    .card-desc {
+        font-size: 10px !important;
+        line-height: 1.4 !important;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    /* Fix 3: Visual Showroom Gallery Section - reduce size of images (Dense 3-column mosaic grid) */
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+        grid-auto-rows: 95px !important;
+        gap: 8px !important;
+    }
+    .gallery-item.size-wide {
+        grid-column: span 1 !important; /* Force spans to packaging limits */
+    }
+    .gallery-item.size-tall {
+        grid-row: span 1 !important;
+    }
+    .gallery-hover-overlay {
+        padding: 12px !important;
+    }
+    .gallery-hover-overlay h4 {
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+    }
+    .gallery-category {
+        font-size: 7px !important;
+        margin-bottom: 1px !important;
+    }
+    .gallery-icon {
+        top: 12px !important;
+        right: 12px !important;
+        font-size: 11px !important;
+    }
+
+    /* Fix 4: Address/Map adjacent layout - keep them side by side next to each other on mobile! */
+    #contact .grid-container {
+        grid-template-columns: 1.2fr 1fr !important;
+        gap: 20px !important;
+    }
+    .contact-details-box {
+        padding-right: 0 !important;
+    }
+    .map-card-outer {
+        height: 250px !important; /* Perfectly compact map adjacent to the address column */
+    }
+    .info-blocks-wrapper {
+        margin: 20px 0 !important;
+        gap: 12px !important;
+    }
+    .info-item-block {
+        gap: 10px !important;
+    }
+    .info-icon {
+        width: 36px !important;
+        height: 36px !important;
+    }
+    .info-content-text h4 {
+        font-size: 11px !important;
+    }
+    .info-content-text p {
+        font-size: 11px !important;
+        line-height: 1.4 !important;
+    }
+    .contact-buttons-wrapper {
+        flex-direction: column !important;
+        gap: 8px !important;
+    }
+    .contact-buttons-wrapper .btn-primary,
+    .contact-buttons-wrapper .btn-secondary {
+        padding: 10px 14px !important;
+        font-size: 9px !important;
+        width: 100% !important;
+        max-width: 100% !important;
     }
 
     /* Swipeable Horizontal Filter Tabs (Native App Vibe) */
@@ -2299,72 +2419,6 @@ select.form-luxury-input {
     .testimonial-dots {
         margin-top: 15px !important;
     }
-    
-    /* Spacers & Card paddings */
-    .info-blocks-wrapper {
-        margin: 25px 0 !important;
-        gap: 15px !important;
-    }
-    .btn-primary, .btn-secondary {
-        padding: 12px 28px !important;
-    }
-}
-
-@media (max-width: 600px) {
-    /* 2x2 Stats Grid instead of single vertical stacks */
-    .about-stats-grid {
-        grid-template-columns: repeat(2, 1fr) !important;
-        gap: 12px !important;
-    }
-    .stat-card {
-        padding: 22px 12px !important;
-    }
-    .stat-number {
-        font-size: 26px !important;
-        margin-bottom: 4px !important;
-    }
-    .stat-icon-wrapper {
-        width: 44px !important;
-        height: 44px !important;
-        margin-bottom: 12px !important;
-    }
-    .stat-label {
-        font-size: 9px !important;
-        letter-spacing: 1px !important;
-    }
-
-    /* 2-Column Mosaic Gallery Grid (Highly visual and extremely compact) */
-    .gallery-grid {
-        grid-template-columns: repeat(2, 1fr) !important;
-        grid-auto-rows: 140px !important;
-        gap: 10px !important;
-    }
-    .gallery-item.size-wide {
-        grid-column: span 1 !important; /* Normalize spans for dense packaging */
-    }
-    .gallery-item.size-tall {
-        grid-row: span 1 !important;
-    }
-    .gallery-hover-overlay {
-        padding: 15px !important;
-    }
-    .gallery-hover-overlay h4 {
-        font-size: 11px !important;
-    }
-    .gallery-category {
-        font-size: 8px !important;
-        margin-bottom: 2px !important;
-    }
-    .gallery-icon {
-        top: 15px !important;
-        right: 15px !important;
-        font-size: 13px !important;
-    }
-
-    /* Spacers in Showcase */
-    .collections-grid {
-        gap: 20px !important;
-    }
 }
 
 @media (max-width: 480px) {
@@ -2376,6 +2430,15 @@ select.form-luxury-input {
     .logo-sub {
         font-size: 7px !important;
         letter-spacing: 2.5px !important;
+    }
+    
+    /* Strict layout adjustment under 480px to prevent narrow column squishing for map */
+    #contact .grid-container {
+        grid-template-columns: 1fr !important; /* Stack only at ultra-narrow sizes */
+        gap: 25px !important;
+    }
+    .map-card-outer {
+        height: 130px !important; /* Extremely small direct map link preview */
     }
     
     /* Scheme Calculator space optimizations */
